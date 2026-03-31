@@ -1,5 +1,10 @@
-## Hi there 👋
+Hi, I'm Lavanya 
 
+🎓 B.Tech Student at VIT Bhopal University 
+📚 Branch:CSE Core
+📅 Year: 1st Year  
+
+ I am interested in learning programming and improving my digital skills.
 <!--
 **lavanyaa060/lavanyaa060** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
